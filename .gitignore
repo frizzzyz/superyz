@@ -77,4 +77,13 @@ $RECYCLE.BIN/
 # Hasil generate tools (tidak perlu ikut repo)
 /graphify-out/
 
+# File lokal & sementara
+*.local
+*.bak
+*.orig
+*.rej
+.opencode/
+.antislop*/
+/.cache/
+
 !.env.example

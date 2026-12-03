@@ -54,6 +54,8 @@ export function OrderForm() {
           <input
             id="name"
             required
+            maxLength={80}
+            autoComplete="name"
             value={form.name}
             onChange={(event) => update("name", event.target.value)}
             placeholder="Nama kamu"
@@ -66,6 +68,8 @@ export function OrderForm() {
           </label>
           <input
             id="business"
+            maxLength={80}
+            autoComplete="organization"
             value={form.business}
             onChange={(event) => update("business", event.target.value)}
             placeholder="Opsional"
@@ -99,6 +103,7 @@ export function OrderForm() {
         <textarea
           id="message"
           rows={4}
+          maxLength={1000}
           value={form.message}
           onChange={(event) => update("message", event.target.value)}
           placeholder="Contoh: butuh website profil untuk klinik, sudah punya logo."

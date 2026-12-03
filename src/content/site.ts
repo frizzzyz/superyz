@@ -4,7 +4,6 @@ export const site = {
   description:
     "superYZ membuat website profil untuk personal, UMKM, dan bisnis lokal. Desain rapi, cepat, dan siap dipakai untuk meningkatkan kepercayaan calon klien.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://superyz.com",
-  email: process.env.NEXT_PUBLIC_EMAIL ?? "",
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "",
   instagram: "",
   city: "Indonesia",
