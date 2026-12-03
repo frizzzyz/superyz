@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { site } from "@/content/site";
 import { cn } from "@/lib/utils";
 
@@ -10,9 +11,14 @@ export function Logo({
 }) {
   return (
     <span className={cn("inline-flex items-center gap-2.5", className)}>
-      <span className="grid size-8 place-items-center rounded-lg bg-[var(--accent)] text-sm font-bold text-neutral-950">
-        Y
-      </span>
+      <Image
+        src="/icons/logo.png"
+        alt=""
+        width={32}
+        height={32}
+        className="size-8 rounded-lg"
+        priority
+      />
       <span
         className={cn(
           "text-lg font-semibold tracking-tight",

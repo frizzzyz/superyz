@@ -74,4 +74,7 @@ $RECYCLE.BIN/
 .stylelintcache
 
 # ---------- Lain-lain ----------
+# Hasil generate tools (tidak perlu ikut repo)
+/graphify-out/
+
 !.env.example
